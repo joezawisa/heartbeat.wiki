@@ -1,1 +1,1 @@
-Welcome to the california wiki!
+Welcome to the heartbeat simulator wiki!
